@@ -34,5 +34,11 @@ Analysis
 Quick Sort is faster than Bubble Sort, especially for large arrays.This is because Quick Sort uses divide and conquer, while Bubble Sort checks all elements many times.As the array size increases, the execution time also increases.Bubble Sort becomes much slower on large data.Binary Search is very fast because it reduces the search space by half each time.However, it only works on sorted arrays.The results match the expected Big-O complexity.
 Reflection
 In this project, I learned how different algorithms work and how their performance changes depending on the input size.I also understood the difference between theoretical complexity and actual execution time.The main challenge was implementing Quick Sort and understanding how recursion works.
-Results are shown in program output.
+## Screenshots
+
+![Result 1](docs/screenshots/result1.jpeg)
+
+![Result 2](docs/screenshots/result2.jpeg)
+
+![Result 3](docs/screenshots/result3.jpeg)
 
